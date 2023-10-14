@@ -19,27 +19,21 @@ ICRC7-dSBT is an extension of the ICRC-7 standard. This extension implements the
 #### Method to retrieve the URI containing collection information
 
 ```candid "Methods" +=
-icrc7_collectionUri : (collectionId: nat) -> record {
-  status: text;
-  collectionUri: text;
-};
+icrc7_collectionUri : (collectionId: nat) -> variant { Ok: text; Err: Error; };
 ```
 
 #### Method to retrieve the URI containing specific token instance information
 
 ```candid "Methods" +=
-icrc7_badgeUri : (badgeId: nat) -> record {
-  status: text;
-  badgeUri: text;
-};
+icrc7_badgeUri : (badgeId: nat) -> variant { Ok: text; Err: Error; };
 ```
 
 #### Method to retrieve the metadata format of the token
 
 ```candid "Methods" +=
-icrc7_metadataFormat : () -> record {
-  status: text;
-  format: text;  // e.g., "json", "xml", etc.
+icrc7_metadataFormat : () -> variant { 
+  Ok: text;   // e.g., "json", "xml", etc.
+  Err: Error; 
 };
 ```
 
@@ -52,14 +46,14 @@ icrc7_locked : (badgeId: nat) -> (bool) query;
 #### Method to lock a token, making it non-transferable
 
 ```candid "Methods" +=
-icrc7_lock : (badgeId: nat) -> (bool);  
+icrc7_lock : (badgeId: nat) -> variant { Ok: nat; Err: Error; };;  
 };
 ```
 
 #### Method to unlock a token, allowing it to be transferred
 
 ```candid "Methods" +=
-icrc7_unlock : (badgeId: nat) -> (bool);
+icrc7_unlock : (badgeId: nat) -> variant { Ok: nat; Err: Error; };;
 ```
 
 ### 4. Collection Management Methods:
@@ -74,10 +68,10 @@ icrc7_createCollection : (record {
     image: opt blob;
     description: opt text;
   };
-}) -> (nat);
+}) -> variant { Ok: nat; Err: Error; };;
 ```
 
-#### Method to update an existing NFT collection's metadata
+#### Method to update an existing ICRC-7 collection's metadata
 
 ```candid "Methods" +=
 icrc7_updateCollection : (record {
@@ -88,16 +82,13 @@ icrc7_updateCollection : (record {
     image: opt blob;
     description: opt text;
   };
-}) -> (bool);
+}) -> variant { Ok: nat; Err: Error; };;
 ```
 
 #### Method to delete an NFT collection
 
 ```candid "Methods" +=
-icrc7_deleteCollection : (collectionId: nat) -> record {
-  status: text;
-  collectionId: nat;
-};
+icrc7_deleteCollection : (collectionId: nat) -> variant { Ok: nat; Err: Error; };
 ```
 
 ### 5. Events (for future implementation of event system):
