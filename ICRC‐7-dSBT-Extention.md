@@ -1,6 +1,6 @@
 |ICRC|Title|Author|Discussions|Status|Type|Category|Created|
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-|7ext|Dynamic Soulbound Token Extention|Ilia Agafonov (@ilialor)|--|Draft|ICRC-7||2023-10-14|
+|7ext|Dynamic Soulbound Token Extention|Ilia Agafonov (@ilialor)|--|Draft|Extention|ICRC-7|2023-10-14|
 
 # !!!!Draft!!! ICRC-7 Extention
 
