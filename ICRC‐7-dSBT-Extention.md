@@ -4,19 +4,19 @@
 
 # !!!!Draft!!! ICRC-7 Extention
 
-### ICRC-7 Dynamic Soulbound Token Extention (ICRC7-dSBT)
+## ICRC-7 Dynamic Soulbound Token Extention (ICRC7-dSBT)
 
-#### 1. Overview:
+### 1. Overview:
 
 ICRC7-dSBT is an extension of the ICRC-7 standard. This extension implements the "soul binding" feature, which allows tokens to be bound to the user when they are minted and prevent their subsequent transfer.
 
-#### 2. Data:
+### 2. Data:
 
 - **Account**: An account that can have multiple sub-accounts. Each sub-account is identified by a 32-byte string.
 
-#### 3. Token Management Methods:
+### 3. Token Management Methods:
 
-### Method to retrieve the URI containing collection information
+#### Method to retrieve the URI containing collection information
 
 ```candid "Methods" +=
 icrc7_collectionUri : (record {
@@ -27,7 +27,7 @@ icrc7_collectionUri : (record {
 };
 ```
 
-### Method to retrieve the URI containing specific token instance information
+#### Method to retrieve the URI containing specific token instance information
 
 ```candid "Methods" +=
 icrc7_badgeUri : (record {
@@ -38,7 +38,7 @@ icrc7_badgeUri : (record {
 };
 ```
 
-### Method to retrieve the metadata format of the token
+#### Method to retrieve the metadata format of the token
 
 ```candid "Methods" +=
 icrc7_metadataFormat : () -> record {
@@ -47,7 +47,7 @@ icrc7_metadataFormat : () -> record {
 };
 ```
 
-### Method to check if a token is locked, preventing it from being transferred
+#### Method to check if a token is locked, preventing it from being transferred
 
 ```candid "Methods" +=
 icrc7_locked : (record {
@@ -58,7 +58,7 @@ icrc7_locked : (record {
 };
 ```
 
-### Method to lock a token, making it non-transferable
+#### Method to lock a token, making it non-transferable
 
 ```candid "Methods" +=
 icrc7_lock : (record {
@@ -69,7 +69,7 @@ icrc7_lock : (record {
 };
 ```
 
-### Method to unlock a token, allowing it to be transferred
+#### Method to unlock a token, allowing it to be transferred
 
 ```candid "Methods" +=
 icrc7_unlock : (record {
@@ -80,9 +80,10 @@ icrc7_unlock : (record {
 };
 ```
 
-#### 4. Collection Management Methods:
+### 4. Collection Management Methods:
 
-###  Creates a new ICRC-7 collection.
+####  Creates a new ICRC-7 collection.
+
 ```candid "Methods" +=
 icrc7_createCollection : (record {
   metadata: record {
@@ -98,7 +99,7 @@ icrc7_createCollection : (record {
 };
 ```
 
-### Method to update an existing NFT collection's metadata
+#### Method to update an existing NFT collection's metadata
 
 ```candid "Methods" +=
 icrc7_updateCollection : (record {
@@ -115,7 +116,7 @@ icrc7_updateCollection : (record {
 };
 ```
 
-### Method to delete an NFT collection
+#### Method to delete an NFT collection
 
 ```candid "Methods" +=
 icrc7_deleteCollection : (record {
@@ -126,7 +127,7 @@ icrc7_deleteCollection : (record {
 };
 ```
 
-#### 5. Events (for future implementation of event system):
+### 5. Events (for future implementation of event system):
 
 - **Mint**: Triggered when a new token is minted. Contains `badgeId`, `nftAddress`, and `nftTokenId`.
 - **CollectionCreated**: Triggered upon the creation of a new collection. Contains the collection identifier and metadata.
