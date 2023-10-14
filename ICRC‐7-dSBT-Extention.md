@@ -19,9 +19,7 @@ ICRC7-dSBT is an extension of the ICRC-7 standard. This extension implements the
 #### Method to retrieve the URI containing collection information
 
 ```candid "Methods" +=
-icrc7_collectionUri : (record {
-  collectionId: text;
-}) -> record {
+icrc7_collectionUri : (collectionId: nat) -> record {
   status: text;
   collectionUri: text;
 };
@@ -30,9 +28,7 @@ icrc7_collectionUri : (record {
 #### Method to retrieve the URI containing specific token instance information
 
 ```candid "Methods" +=
-icrc7_badgeUri : (record {
-  badgeId: text;
-}) -> record {
+icrc7_badgeUri : (badgeId: nat) -> record {
   status: text;
   badgeUri: text;
 };
@@ -50,9 +46,7 @@ icrc7_metadataFormat : () -> record {
 #### Method to check if a token is locked, preventing it from being transferred
 
 ```candid "Methods" +=
-icrc7_locked : (record {
-  badgeId: text;
-}) -> record {
+icrc7_locked : (badgeId: nat) -> record {
   status: text;
   locked: bool;
 };
@@ -61,9 +55,7 @@ icrc7_locked : (record {
 #### Method to lock a token, making it non-transferable
 
 ```candid "Methods" +=
-icrc7_lock : (record {
-  badgeId: text;
-}) -> record {
+icrc7_lock : (badgeId: nat) -> record {
   status: text;
   message: text;
 };
@@ -72,9 +64,7 @@ icrc7_lock : (record {
 #### Method to unlock a token, allowing it to be transferred
 
 ```candid "Methods" +=
-icrc7_unlock : (record {
-  badgeId: text;
-}) -> record {
+icrc7_unlock : (badgeId: nat) -> record {
   status: text;
   message: text;
 };
@@ -94,7 +84,7 @@ icrc7_createCollection : (record {
   };
 }) -> record {
   status: text;
-  collectionId: text;
+  collectionId: nat;
   message: text;
 };
 ```
@@ -103,7 +93,7 @@ icrc7_createCollection : (record {
 
 ```candid "Methods" +=
 icrc7_updateCollection : (record {
-  collectionId: text;
+  collectionId: nat;
   newMetadata: record {
     collectionName: opt text;
     symbol: opt text;
@@ -119,9 +109,7 @@ icrc7_updateCollection : (record {
 #### Method to delete an NFT collection
 
 ```candid "Methods" +=
-icrc7_deleteCollection : (record {
-  collectionId: text;
-}) -> record {
+icrc7_deleteCollection : (collectionId: nat) -> record {
   status: text;
   message: text;
 };
