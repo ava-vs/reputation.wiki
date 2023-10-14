@@ -18,14 +18,14 @@ ICRC7-dSBT is an extension of the ICRC-7 standard. This extension implements the
 
 - **icrc7_collectionUri**: Returns the URI containing collection information.
 - **icrc7_badgeUri**: Returns the URI containing specific token instance information.
-- **icrc7_metadataFormat**: Returns the metadata format.
+- **icrc7_metadataFormat**: Returns the metadata format of the token.
 - **icrc7_locked**: Checks if a token is locked, preventing it from being transferred.
 - **icrc7_lock**: Locks a token, making it non-transferable.
 - **icrc7_unlock**: Unlocks a token, allowing it to be transferred.
 
 #### 4. Collection Management Methods:
 
-- **icrc7_createCollection**: Creates a new NFT collection. Takes collection metadata (e.g., name, symbol, image, etc.) and returns the identifier of the new collection.
+- **icrc7_createCollection**: Creates a new ICRC-7 collection. Takes collection metadata (e.g., name, symbol, image, etc.) and returns the identifier of the new collection.
 - **icrc7_updateCollection**: Modifies the metadata of an existing collection. Takes the collection identifier and new metadata. Can only be invoked by the collection owner.
 - **icrc7_deleteCollection**: Deletes a collection and all its associated tokens. Takes the collection identifier. Can only be invoked by the collection owner.
 
