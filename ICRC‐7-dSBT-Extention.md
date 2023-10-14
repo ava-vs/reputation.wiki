@@ -29,7 +29,7 @@ ICRC7-dSBT is an extension of the ICRC-7 standard. This extension implements the
 - **icrc7_updateCollection**: Modifies the metadata of an existing collection. Takes the collection identifier and new metadata. Can only be invoked by the collection owner.
 - **icrc7_deleteCollection**: Deletes a collection and all its associated tokens. Takes the collection identifier. Can only be invoked by the collection owner.
 
-#### 5. Events (for further):
+#### 5. Events (for future implementation of event system):
 
 - **Mint**: Triggered when a new token is minted. Contains `badgeId`, `nftAddress`, and `nftTokenId`.
 - **CollectionCreated**: Triggered upon the creation of a new collection. Contains the collection identifier and metadata.
@@ -38,4 +38,4 @@ ICRC7-dSBT is an extension of the ICRC-7 standard. This extension implements the
 
 ---
 
-The ICRC7-dSBT extension provides a some functions for creating non-transferable tokens on the Internet Computer platform, considering the features and requirements of ICRC-7.
+The ICRC7-dSBT extension provides a some functions for creating non-transferable tokens on the Internet Computer, considering the features and requirements of ICRC-7.
