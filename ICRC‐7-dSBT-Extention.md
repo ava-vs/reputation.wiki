@@ -25,13 +25,13 @@ icrc7_collectionUri : (collectionId: nat) -> variant { Ok: text; Err: Error; };
 #### Method to retrieve the URI containing specific token instance information
 
 ```candid "Methods" +=
-icrc7_badgeUri : (badgeId: nat) -> variant { Ok: text; Err: Error; };
+icrc7_badgeUri : (tokenId: nat) -> variant { Ok: text; Err: Error; };
 ```
 
 #### Method to retrieve the metadata format of the token
 
 ```candid "Methods" +=
-icrc7_metadataFormat : () -> variant { 
+icrc7_metadataFormat : (tokenId: nat) -> variant { 
   Ok: text;   // e.g., "json", "xml", etc.
   Err: Error; 
 };
@@ -40,20 +40,24 @@ icrc7_metadataFormat : () -> variant {
 #### Method to check if a token is locked, preventing it from being transferred
 
 ```candid "Methods" +=
-icrc7_locked : (badgeId: nat) -> (bool) query;
+icrc7_locked : (tokenId: nat) -> (bool) query;
 ```
 
 #### Method to lock a token, making it non-transferable
 
 ```candid "Methods" +=
-icrc7_lock : (badgeId: nat) -> variant { Ok: nat; Err: Error; };;  
-};
+icrc7_lock : (tokenId: nat) -> variant { 
+ Ok: nat;     // tokenId
+ Err: Error; 
+};  
 ```
 
 #### Method to unlock a token, allowing it to be transferred
 
 ```candid "Methods" +=
-icrc7_unlock : (badgeId: nat) -> variant { Ok: nat; Err: Error; };;
+icrc7_unlock : (tokenId: nat) -> variant { 
+ Ok: nat;    // tokenId
+ Err: Error; };
 ```
 
 ### 4. Collection Management Methods:
@@ -68,7 +72,9 @@ icrc7_createCollection : (record {
     image: opt blob;
     description: opt text;
   };
-}) -> variant { Ok: nat; Err: Error; };;
+}) -> variant { 
+ Ok: nat;        // collectionId
+ Err: Error; };
 ```
 
 #### Method to update an existing ICRC-7 collection's metadata
@@ -82,13 +88,18 @@ icrc7_updateCollection : (record {
     image: opt blob;
     description: opt text;
   };
-}) -> variant { Ok: nat; Err: Error; };;
+}) -> variant { 
+ Ok: nat;      // collectionId
+ Err: Error; 
+};
 ```
 
 #### Method to delete an NFT collection
 
 ```candid "Methods" +=
-icrc7_deleteCollection : (collectionId: nat) -> variant { Ok: nat; Err: Error; };
+icrc7_deleteCollection : (collectionId: nat) -> variant { 
+ Ok: nat;       // collectionId
+ Err: Error; };
 ```
 
 ### 5. Events (for future implementation of event system):
