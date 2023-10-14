@@ -46,28 +46,20 @@ icrc7_metadataFormat : () -> record {
 #### Method to check if a token is locked, preventing it from being transferred
 
 ```candid "Methods" +=
-icrc7_locked : (badgeId: nat) -> record {
-  status: text;
-  locked: bool;
-};
+icrc7_locked : (badgeId: nat) -> (bool) query;
 ```
 
 #### Method to lock a token, making it non-transferable
 
 ```candid "Methods" +=
-icrc7_lock : (badgeId: nat) -> record {
-  status: text;
-  message: text;
+icrc7_lock : (badgeId: nat) -> (bool);  
 };
 ```
 
 #### Method to unlock a token, allowing it to be transferred
 
 ```candid "Methods" +=
-icrc7_unlock : (badgeId: nat) -> record {
-  status: text;
-  message: text;
-};
+icrc7_unlock : (badgeId: nat) -> (bool);
 ```
 
 ### 4. Collection Management Methods:
@@ -82,11 +74,7 @@ icrc7_createCollection : (record {
     image: opt blob;
     description: opt text;
   };
-}) -> record {
-  status: text;
-  collectionId: nat;
-  message: text;
-};
+}) -> (nat);
 ```
 
 #### Method to update an existing NFT collection's metadata
@@ -100,10 +88,7 @@ icrc7_updateCollection : (record {
     image: opt blob;
     description: opt text;
   };
-}) -> record {
-  status: text;
-  message: text;
-};
+}) -> (bool);
 ```
 
 #### Method to delete an NFT collection
@@ -111,7 +96,7 @@ icrc7_updateCollection : (record {
 ```candid "Methods" +=
 icrc7_deleteCollection : (collectionId: nat) -> record {
   status: text;
-  message: text;
+  collectionId: nat;
 };
 ```
 
