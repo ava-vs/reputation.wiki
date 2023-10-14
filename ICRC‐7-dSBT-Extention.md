@@ -16,18 +16,115 @@ ICRC7-dSBT is an extension of the ICRC-7 standard. This extension implements the
 
 #### 3. Token Management Methods:
 
-- **icrc7_collectionUri**: Returns the URI containing collection information.
-- **icrc7_badgeUri**: Returns the URI containing specific token instance information.
-- **icrc7_metadataFormat**: Returns the metadata format of the token.
-- **icrc7_locked**: Checks if a token is locked, preventing it from being transferred.
-- **icrc7_lock**: Locks a token, making it non-transferable.
-- **icrc7_unlock**: Unlocks a token, allowing it to be transferred.
+### Method to retrieve the URI containing collection information
+
+```candid "Methods" +=
+icrc7_collectionUri : (record {
+  collectionId: text;
+}) -> record {
+  status: text;
+  collectionUri: text;
+};
+```
+
+### Method to retrieve the URI containing specific token instance information
+
+```candid "Methods" +=
+icrc7_badgeUri : (record {
+  badgeId: text;
+}) -> record {
+  status: text;
+  badgeUri: text;
+};
+```
+
+### Method to retrieve the metadata format of the token
+
+```candid "Methods" +=
+icrc7_metadataFormat : () -> record {
+  status: text;
+  format: text;  // e.g., "json", "xml", etc.
+};
+```
+
+### Method to check if a token is locked, preventing it from being transferred
+
+```candid "Methods" +=
+icrc7_locked : (record {
+  badgeId: text;
+}) -> record {
+  status: text;
+  locked: bool;
+};
+```
+
+### Method to lock a token, making it non-transferable
+
+```candid "Methods" +=
+icrc7_lock : (record {
+  badgeId: text;
+}) -> record {
+  status: text;
+  message: text;
+};
+```
+
+### Method to unlock a token, allowing it to be transferred
+
+```candid "Methods" +=
+icrc7_unlock : (record {
+  badgeId: text;
+}) -> record {
+  status: text;
+  message: text;
+};
+```
 
 #### 4. Collection Management Methods:
 
-- **icrc7_createCollection**: Creates a new ICRC-7 collection. Takes collection metadata (e.g., name, symbol, image, etc.) and returns the identifier of the new collection.
-- **icrc7_updateCollection**: Modifies the metadata of an existing collection. Takes the collection identifier and new metadata. Can only be invoked by the collection owner.
-- **icrc7_deleteCollection**: Deletes a collection and all its associated tokens. Takes the collection identifier. Can only be invoked by the collection owner.
+###  Creates a new ICRC-7 collection.
+```candid "Methods" +=
+icrc7_createCollection : (record {
+  metadata: record {
+    collectionName: text;
+    symbol: text;
+    image: opt blob;
+    description: opt text;
+  };
+}) -> record {
+  status: text;
+  collectionId: text;
+  message: text;
+};
+```
+
+### Method to update an existing NFT collection's metadata
+
+```candid "Methods" +=
+icrc7_updateCollection : (record {
+  collectionId: text;
+  newMetadata: record {
+    collectionName: opt text;
+    symbol: opt text;
+    image: opt blob;
+    description: opt text;
+  };
+}) -> record {
+  status: text;
+  message: text;
+};
+```
+
+### Method to delete an NFT collection
+
+```candid "Methods" +=
+icrc7_deleteCollection : (record {
+  collectionId: text;
+}) -> record {
+  status: text;
+  message: text;
+};
+```
 
 #### 5. Events (for future implementation of event system):
 
