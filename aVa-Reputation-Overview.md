@@ -1,0 +1,45 @@
+# aVa Reputation
+
+## aVa: Action-Based Decentralized Reputation Landscape.
+
+### Description
+
+Each step you take alters the collective reputation of projects, services, products, or individuals, all within a transparent and decentralized setting.
+
+Immerse in projects using Internet Identity, and observe your reputation escalate in tandem with your accomplishments.
+
+### How Reputation works:
+
+![reputation](https://github.com/ava-vs/verification/assets/87578795/c2e346ca-bc9a-4506-96f9-a71c471fdd81)
+
+### Overview
+
+The **Reputation** of aVa project is the professionalism of the work or service performed. It's confirmed by experts. 
+
+It can be associated with various entities such as products, projects, individuals, services, and documents. 
+
+To obtain reputation, documents or evidence of professionally executed work must be presented. For individuals, this can include articles posted on social media or websites, completed tasks in a project, or completed training courses on a specialized platform. 
+
+Projects can receive reputation through documents showcasing project results, such as delivery notes or diplomas. 
+
+Similarly, product reputation is generated through customer feedback on delivery documents, which can impact the reputation of the manufacturer.
+
+The reputation system is administered by experts, participants who have demonstrated their professional competence, such as through published works, and have accumulated a certain amount of reputation themselves.
+
+Reputation badges are comprised of the highest reputation values in specific fields, represented by tags, which can be assigned to document by the author or by the aVa project.
+
+
+### Reputation acquisition mechanisms:
+
+* A person's reputation is given to documents confirming professionally performed work (e.g. an article in a social network, on a website; a training course on a special platform; completed tasks in a project, etc.);
+* Project reputation is given to documents showing the results of a project (delivery notes of delivered goods or completed orders, diplomas, etc.);
+* Product reputation is given to delivery documents with customer feedback and affects the manufacturer's reputation;
+* Document reputation is placed on the document itself;
+* Reputation is given to participants who have a certain level of reputation (hereinafter - experts) in a given field of knowledge. Experts are participants registered in the reputation system who have received a confirmation of their professional competence. Confirmations are issued, for example, on the basis of published works. 
+* The reputation badge consists of 3-5 parts with the highest reputation values in the respective fields (example for a document with the tags IT, AI, Java, Robots): 
+
+Tags can be set independently by the author and/or by the aVa project.
+
+## Reputation Badge
+
+See [Reputation Badge page](https://github.com/ava-vs/verification/wiki/Reputation-Badge-(dSBT))
