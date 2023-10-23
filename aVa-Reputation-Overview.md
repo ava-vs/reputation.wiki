@@ -40,6 +40,8 @@ Reputation badges are comprised of the highest reputation values in specific fie
 
 Tags can be set independently by the author and/or by the aVa project.
 
+The period of possible reputation gain is 3 years from the date of publication.
+
 ### Reputation Badge
 
 See [Reputation Badge page](https://github.com/ava-vs/verification/wiki/Reputation-Badge-(dSBT))
@@ -58,7 +60,7 @@ Coming soon
 
 ### Reputation Burning
 
-Coming soonWhen someone's professionalism is disproved, the reputation of the person who disproved it is reduced at the same time ("reputation burning").
+When someone's professionalism is disproved, the reputation of the person who disproved it is reduced at the same time ("reputation burning").
 
 Reputation burning is possible for the author's material in an amount not exceeding the distributed reputation of the participant, and once per participant (i.e. for an author's article, a participant with 3 tokens of distributed reputation can burn up to 3 reputations, losing up to 3 points of his base reputation; on the next and subsequent days, this participant cannot minus this material).
 
