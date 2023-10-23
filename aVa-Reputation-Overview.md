@@ -14,7 +14,7 @@ Immerse in projects using Internet Identity, and observe your reputation escalat
 
 ### Overview
 
-The **Reputation** of aVa project is the professionalism of the work or service performed. It's confirmed by experts. 
+The **Reputation** of aVa project is the professionalism of the work or service performed. It's confirmed by [experts](Experts). 
 
 It can be associated with various entities such as products, projects, individuals, services, and documents. 
 
@@ -44,7 +44,29 @@ Tags can be set independently by the author and/or by the aVa project.
 
 See [Reputation Badge page](https://github.com/ava-vs/verification/wiki/Reputation-Badge-(dSBT))
 
+## Experts
+
+The reputation system is managed by experts - participants who have proven their expertise, e.g. through published work, and have earned a certain reputation.
+
+Any user can become an expert. To do so, he/she must publish some documents in the reputation system - books, articles, orders, projects, etc., and receive positive feedback from existing experts.
+
+Each user can be an expert in a maximum of 5 knowledge areas ("branches").
+
+## Reputation Sharing
+
+Coming soon
+
 ## Reputation Burning
+
+Coming soon
+
+## Reputation meltdown
+
+A member's reputation that is not supported by creating new documents or participating in new projects will decrease ("melt"). 
+
+The rate of reputation loss ("meltdown") is 10% for users and 30% for experts per year.
+
+## Branches
 
 Coming soon
 
