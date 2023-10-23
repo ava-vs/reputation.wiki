@@ -46,6 +46,12 @@ The period of possible reputation gain is 3 years from the date of publication.
 
 See [Reputation Badge page](https://github.com/ava-vs/verification/wiki/Reputation-Badge-(dSBT))
 
+### Consumers
+
+If the user has a reputation balance lower than the threshold (currently 5), he/she is called a "Consumer".
+
+The consumer reputation account can be used to reduce the reputation of a product or service (product, project and product reputation), the sum of product (service) reputation is the supplier's reputation, regardless of his professional competence.
+
 ### Experts
 
 The reputation system is managed by experts - participants who have proven their expertise, e.g. through published work, and have earned a certain reputation.
