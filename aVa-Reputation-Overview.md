@@ -40,11 +40,11 @@ Reputation badges are comprised of the highest reputation values in specific fie
 
 Tags can be set independently by the author and/or by the aVa project.
 
-## Reputation Badge
+### Reputation Badge
 
 See [Reputation Badge page](https://github.com/ava-vs/verification/wiki/Reputation-Badge-(dSBT))
 
-## Experts
+### Experts
 
 The reputation system is managed by experts - participants who have proven their expertise, e.g. through published work, and have earned a certain reputation.
 
@@ -52,25 +52,25 @@ Any user can become an expert. To do so, he/she must publish some documents in t
 
 Each user can be an expert in a maximum of 5 knowledge areas ("branches").
 
-## Reputation Sharing
+### Reputation Sharing
 
 Coming soon
 
-## Reputation Burning
+### Reputation Burning
 
 Coming soon
 
-## Reputation meltdown
+### Reputation meltdown
 
 A member's reputation that is not supported by creating new documents or participating in new projects will decrease ("melt"). 
 
 The rate of reputation loss ("meltdown") is 10% for users and 30% for experts per year.
 
-## Branches
+### Branches
 
 Coming soon
 
-## API documentation
+### API documentation
 
 Coming soon
 
