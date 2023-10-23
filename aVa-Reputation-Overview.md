@@ -56,7 +56,9 @@ The consumer reputation account can be used to reduce the reputation of a produc
 
 The reputation system is managed by experts - participants who have proven their expertise, e.g. through published work, and have earned a certain reputation.
 
-Any user can become an expert. To do so, he/she must publish some documents in the reputation system - books, articles, orders, projects, etc., and receive positive feedback from existing experts.
+Once a consumer exceeds the reputation balance threshold (currently 5), they can become an expert.
+
+To do so, he/she must publish some documents in the reputation system - books, articles, orders, projects, etc., and receive positive feedback from existing experts.
 
 Each user can be an expert in a maximum of 5 knowledge areas ("branches").
 
