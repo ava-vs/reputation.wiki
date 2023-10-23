@@ -64,7 +64,7 @@ Each user can be an expert in a maximum of 5 knowledge areas ("branches").
 
 ### Reputation Sharing
 
-Coming soon
+Each expert receives daily shared reputation tokens equal to his or her balance in each industry.
 
 ### Reputation Burning
 
