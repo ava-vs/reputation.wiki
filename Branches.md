@@ -1,3 +1,26 @@
+# Branches
+
+## Overview
+
+Coming soon
+
+## Format
+
+The IC address: <code>```<principal>-<checksum>.<compressed-subaccount>```</code>.
+
+The IC aVa Reputation subaccount consists of 9 digits: <SFFNNNGGG> (e.g. <102003004>), 
+
+where 
+
+  1 - one digit, name of Science from [FOS](#field-of-science-and-technology), 1=Natural sciences;
+
+  02 - two digits, Focus within the science from [FOS](#field-of-science-and-technology), 02=Computer and information sciences;
+
+  003 - three digits, Narrow focus ([aVa cipher](#ava-cipher), 003=Programming Languages);
+
+  004 - three digits, Group code ([aVa cipher](#ava-cipher), 004=Java).
+
+
 ## Fields of Science and Technology
 
 1.  ### [Natural sciences](https://en.wikipedia.org/wiki/Natural_sciences)
@@ -99,7 +122,28 @@
 
 6.5. Other humanities
 
+### aVa Cipher
 
+#### Narrow focus
+
+001 - Internet Computer (IC);
+
+002 - aVa projects;
+
+003 - Programming Languages;
+
+
+#### Groups
+
+001 - Motoko;
+
+002 - Rust;
+
+003 - Javascript;
+
+004 - Java;
+
+ 
 
 
 
