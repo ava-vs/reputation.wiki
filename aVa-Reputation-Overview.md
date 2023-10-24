@@ -14,7 +14,7 @@ Immerse in projects using Internet Identity, and observe your reputation escalat
 
 ### Overview
 
-The **Reputation** of aVa project is the professionalism of the work or service performed. It's confirmed by [experts](Experts). 
+The **Reputation** of aVa project is the professionalism of the work or service performed. It's confirmed by [experts](#experts). 
 
 It can be associated with various entities such as products, projects, individuals, services, and documents. 
 
