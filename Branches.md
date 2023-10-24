@@ -8,17 +8,17 @@ Coming soon
 
 The IC address: <code>```<principal>-<checksum>.<compressed-subaccount>```</code>.
 
-The IC aVa Reputation subaccount consists of 9 digits: <SFFNNNGGG> (e.g. <102003004>), 
+The IC aVa Reputation subaccount consists of 9 digits: ```<SFFNNNGGG>``` (e.g. <102003004>), 
 
 where 
 
-  1 - one digit, name of Science from [FOS](#field-of-science-and-technology), 1=Natural sciences;
+* S (1): one digit, name of Science from [FOS](#field-of-science-and-technology), 1=Natural sciences;
 
-  02 - two digits, Focus within the science from [FOS](#field-of-science-and-technology), 02=Computer and information sciences;
+* FF (02): two digits, Focus within the science from [FOS](#field-of-science-and-technology), 02=Computer and information sciences;
 
-  003 - three digits, Narrow focus ([aVa cipher](#ava-cipher), 003=Programming Languages);
+* NNN (003): three digits, Narrow focus ([aVa cipher](#ava-cipher), 003=Programming Languages);
 
-  004 - three digits, Group code ([aVa cipher](#ava-cipher), 004=Java).
+* GGG (004): three digits, Group code ([aVa cipher](#ava-cipher), 004=Java).
 
 
 ## Fields of Science and Technology
