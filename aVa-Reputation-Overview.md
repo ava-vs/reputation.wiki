@@ -35,7 +35,8 @@ Reputation badges are comprised of the highest reputation values in specific fie
 * Project reputation is given to documents showing the results of a project (delivery notes of delivered goods or completed orders, diplomas, etc.);
 * Product reputation is given to delivery documents with customer feedback and affects the manufacturer's reputation;
 * Document reputation is placed on the document itself;
-* Reputation is given by participants who have a certain level of reputation (hereinafter - experts) in a given field of knowledge. [Experts](#experts) are participants registered in the reputation system who have received a confirmation of their professional competence. Confirmations are issued, for example, on the basis of published works. 
+* The maximum reputation change per document is 10;
+* Reputation is given by participants who have a certain level of reputation (hereinafter - experts) in a given field of knowledge. [Experts](#experts) are participants registered in the reputation system who have received a confirmation of their professional competence. Confirmations are issued, for example, on the basis of published works; 
 * The reputation badge consists of 3-5 parts with the highest reputation values in the respective fields (example for a document with the tags IT, AI, Java, Robots): 
 
 Tags can be set independently by the author and/or by the aVa project.
@@ -48,7 +49,7 @@ See [Reputation Badge page](https://github.com/ava-vs/verification/wiki/Reputati
 
 ### Consumers
 
-If the user has a reputation balance lower than the threshold (currently 5), he/she is called a "Consumer".
+If the user has a reputation balance lower than the threshold (currently 50), he/she is called a "Consumer".
 
 The consumer reputation account can be used to reduce the reputation of a product or service (product, project and product reputation), the sum of product (service) reputation is the supplier's reputation, regardless of his professional competence.
 
@@ -56,7 +57,7 @@ The consumer reputation account can be used to reduce the reputation of a produc
 
 The reputation system is managed by experts - participants who have proven their expertise, e.g. through published work, and have earned a certain reputation.
 
-Once a consumer exceeds the reputation balance threshold (currently 5), they can become an expert.
+As soon as a consumer exceeds the threshold of the branch's reputation balance (currently 50), they can become an expert.
 
 To do so, he/she must publish some documents in the reputation system - books, articles, orders, projects, etc., and receive positive feedback from existing experts.
 
