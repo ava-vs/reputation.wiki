@@ -86,5 +86,5 @@ Coming soon
 
 ### API documentation
 
-Coming soon
+See [API Documentation](https://github.com/ava-vs/reputation/wiki/aVa-Reputation-API)
 
