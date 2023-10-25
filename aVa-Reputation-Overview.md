@@ -63,7 +63,7 @@ To do so, he/she must publish some documents in the reputation system - books, a
 
 Each user can be an expert in a maximum of 5 knowledge areas ("branches").
 
-### Reputation Distribution 
+### Reputation Distribution (Recognition)
 
 Each expert receives Distributive Reputation Tokens (DRTs) daily, in an amount equal to his or her balance in each branch. 
 
