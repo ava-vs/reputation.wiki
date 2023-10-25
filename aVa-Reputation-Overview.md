@@ -63,9 +63,13 @@ To do so, he/she must publish some documents in the reputation system - books, a
 
 Each user can be an expert in a maximum of 5 knowledge areas ("branches").
 
-### Reputation Sharing
+### Reputation Distribution 
 
-Each expert receives daily shared reputation tokens equal to his or her balance in each industry.
+Each expert receives Distributive Reputation Tokens (DRTs) daily, in an amount equal to his or her balance in each branch. 
+
+DRTs are used to increase the reputation of other users. 
+
+An expert should "like" a document in the aVa system, and the author of that document will increase the corresponding reputation balance.
 
 ### Reputation Burning
 
@@ -75,6 +79,12 @@ Reputation burning is possible for the author's material in an amount not exceed
 
 You cannot burn the reputation of an expert whose reputation is higher than yours. 
 
+### Reputation Sharing
+
+If a document has multiple authors or branches (tags), the author(s) should set the reputation distribution shares. 
+
+By default, the first 5 authors or branches get an equal share of the reputation (e.g. 20% each if the document has 5 tags).
+
 ### Reputation meltdown
 
 A member's reputation that is not supported by creating new documents or participating in new projects will decrease ("melt"). 
@@ -83,7 +93,7 @@ The rate of reputation loss ("meltdown") is 10% for users and 30% for experts pe
 
 ### Branches
 
-Coming soon
+See [Branches](https://github.com/ava-vs/reputation/wiki/Branches)
 
 ### API documentation
 
