@@ -1,6 +1,6 @@
 |ICRC|Title|Author|Discussions|Status|Type|Category|Created|
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-|7ext|Dynamic Soulbound Token Extention|Ilia Agafonov (@ilialor)|--|Draft|Extention|ICRC-7|2023-10-14|
+|XXext|Dynamic Soulbound Token Extention|Ilia Agafonov (@ilialor)|--|Draft|Extention|ICRC-7|2023-10-14|
 
 # !!!!Draft!!! ICRC-7 Extention
 
@@ -19,20 +19,20 @@ ICRC7-dSBT is an extension of the ICRC-7 standard. This extension implements the
 #### Method to retrieve the URI containing collection information
 
 ```candid "Methods" +=
-icrc7_collectionUri : (collectionId: nat) -> variant { Ok: text; Err: Error; };
+icrcxx_collectionUri : (collectionId: nat) -> variant { Ok: text; Err: Error; };
 ```
 
 #### Method to retrieve the URI containing specific token instance information
 
 ```candid "Methods" +=
-icrc7_badgeUri : (tokenId: nat) -> variant { Ok: text; Err: Error; };
+icrcxx_badgeUri : (tokenId: nat) -> variant { Ok: text; Err: Error; };
 ```
 
 #### Method to retrieve the metadata format of the token
 
 ```candid "Methods" +=
-icrc7_metadataFormat : (tokenId: nat) -> variant { 
-  Ok: text;   // e.g., "json", "xml", etc.
+icrcxx_metadata_format : (tokenId: nat) -> variant { 
+  Ok: text;   // custom format type such as "ava", "agorapp", "dfinity", etc.
   Err: Error; 
 };
 ```
@@ -40,13 +40,13 @@ icrc7_metadataFormat : (tokenId: nat) -> variant {
 #### Method to check if a token is locked, preventing it from being transferred
 
 ```candid "Methods" +=
-icrc7_locked : (tokenId: nat) -> (bool) query;
+icrcxx_locked : (tokenId: nat) -> (bool) query;
 ```
 
 #### Method to lock a token, making it non-transferable
 
 ```candid "Methods" +=
-icrc7_lock : (tokenId: nat) -> variant { 
+icrcxx_lock : (tokenId: nat) -> variant { 
  Ok: nat;     // tokenId
  Err: Error; 
 };  
@@ -55,7 +55,7 @@ icrc7_lock : (tokenId: nat) -> variant {
 #### Method to unlock a token, allowing it to be transferred
 
 ```candid "Methods" +=
-icrc7_unlock : (tokenId: nat) -> variant { 
+icrcxx_unlock : (tokenId: nat) -> variant { 
  Ok: nat;    // tokenId
  Err: Error; };
 ```
@@ -65,7 +65,7 @@ icrc7_unlock : (tokenId: nat) -> variant {
 ####  Creates a new ICRC-7 collection.
 
 ```candid "Methods" +=
-icrc7_createCollection : (record {
+icrcxx_createCollection : (record {
   metadata: record {
     collectionName: text;
     symbol: text;
@@ -80,7 +80,7 @@ icrc7_createCollection : (record {
 #### Method to update an existing ICRC-7 collection's metadata
 
 ```candid "Methods" +=
-icrc7_updateCollection : (record {
+icrcxx_updateCollection : (record {
   collectionId: nat;
   newMetadata: record {
     collectionName: opt text;
@@ -97,7 +97,7 @@ icrc7_updateCollection : (record {
 #### Method to delete an NFT collection
 
 ```candid "Methods" +=
-icrc7_deleteCollection : (collectionId: nat) -> variant { 
+icrcxx_deleteCollection : (collectionId: nat) -> variant { 
  Ok: nat;       // collectionId
  Err: Error; };
 ```
@@ -111,4 +111,4 @@ icrc7_deleteCollection : (collectionId: nat) -> variant {
 
 ---
 
-The ICRC7-dSBT extension provides a some functions for creating non-transferable tokens on the Internet Computer, considering the features and requirements of ICRC-7.
+The ICRC-XX extension provides a some functions for creating non-transferable tokens on the Internet Computer, considering the features and requirements of ICRC-7.
