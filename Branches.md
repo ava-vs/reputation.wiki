@@ -12,13 +12,13 @@ The IC aVa Reputation subaccount consists of 9 digits: ```<SFFNNNGGG>``` (e.g. <
 
 where 
 
-* S (1): one digit, name of Science from [FOS](#field-of-science-and-technology), 1=Natural sciences;
+* S (1): one digit, name of <ins>S</ins>cience from [FOS](#field-of-science-and-technology), 1=Natural sciences;
 
-* FF (02): two digits, Focus within the science from [FOS](#field-of-science-and-technology), 02=Computer and information sciences;
+* FF (02): two digits, <ins>F</ins>ocus within the science from [FOS](#field-of-science-and-technology), 02=Computer and information sciences;
 
-* NNN (003): three digits, Narrow focus ([aVa cipher](#ava-cipher), 003=Programming Languages);
+* NNN (003): three digits, <ins>N</ins>arrow focus ([aVa cipher](#ava-cipher), 003=Programming Languages);
 
-* GGG (004): three digits, Group code ([aVa cipher](#ava-cipher), 004=Java).
+* GGG (004): three digits, <ins>G</ins>roup code ([aVa cipher](#ava-cipher), 004=Java).
 
 
 ## Fields of Science and Technology
@@ -121,6 +121,7 @@ where
 6.4. Arts ([arts](https://en.wikipedia.org/wiki/Arts), history of arts, [performing arts](https://en.wikipedia.org/wiki/Performing_arts), music)
 
 6.5. Other humanities
+
 
 ### aVa Cipher
 
