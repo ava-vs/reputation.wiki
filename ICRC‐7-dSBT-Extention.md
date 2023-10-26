@@ -104,7 +104,7 @@ icrcxx_deleteCollection : (collectionId: nat) -> variant {
 
 ### 5. Events (for future implementation of event system):
 
-- **Mint**: Triggered when a new token is minted. Contains `badgeId`, `nftAddress`, and `nftTokenId`.
+- **Mint**: Triggered when a new token is minted. Contains `badgeId`, `tokenAddress`, and `tokenId`.
 - **CollectionCreated**: Triggered upon the creation of a new collection. Contains the collection identifier and metadata.
 - **CollectionUpdated**: Triggered upon updating a collection's metadata. Contains the collection identifier and the new metadata.
 - **CollectionDeleted**: Triggered upon the deletion of a collection. Contains the identifier of the deleted collection.
