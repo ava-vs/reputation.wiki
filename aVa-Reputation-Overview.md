@@ -69,7 +69,9 @@ Each expert receives Distributive Reputation Tokens (DRTs) daily, in an amount e
 
 DRTs are used to increase the reputation of other users. 
 
-An expert should "like" a document in the aVa system, and the author of that document will increase the corresponding reputation balance.
+An expert should evaluate the document in the aVa system, and the author of that document will increase the corresponding reputation balance.
+
+Experts are rewarded with incentive tokens for their efforts.
 
 ### Reputation Burning
 
