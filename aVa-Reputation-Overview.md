@@ -35,7 +35,7 @@ Reputation badges are comprised of the highest reputation values in specific fie
 * Project reputation is given to documents showing the results of a project (delivery notes of delivered goods or completed orders, diplomas, etc.);
 * Product reputation is given to delivery documents with customer feedback and affects the manufacturer's reputation;
 * Document reputation is placed on the document itself;
-* The maximum reputation change per document is 10;
+* The maximum reputation change per document is 100;
 * Reputation is given by participants who have a certain level of reputation (hereinafter - experts) in a given field of knowledge. [Experts](#experts) are participants registered in the reputation system who have received a confirmation of their professional competence. Confirmations are issued, for example, on the basis of published works; 
 * The reputation badge consists of 3-5 parts with the highest reputation values in the respective fields (example for a document with the tags IT, AI, Java, Robots): 
 
