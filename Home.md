@@ -75,7 +75,7 @@ Use-cases for monetizing your Reputation:
   
 10. The system considers no more than **10 documents** with the highest reputation value per member in the total branch balance, so the maximum reputation value is 1000.
 
-11. Reputations of child branches are combined when displaying the badge of the parent branch, but the total reputation value cannot exceed 1000 for experts, 499 for specialists and 99 for users.
+11. Reputations of child branches are combined when the parent branch badge is displayed, but the total reputation value cannot exceed 1000 for experts, 499 for specialists and 99 for users.
 
 See also: 
 * [aVa Wiki](https://github.com/ava-vs/verification/wiki)
