@@ -67,9 +67,9 @@ Use-cases for monetizing your Reputation:
 
 7. A maximum of **100 reputation** can be earned for one **document**;
 
-8. A specialist or expert can leave positive feedback for a maximum of **10 reputations per paper**. 
+8. A specialist or expert can leave positive feedback for a maximum of **10 reputation per paper**. 
 
- _Exception_: aVa project experts can give up to 100 reputations per document once.
+     _Exception_: aVa project experts can give up to 100 reputation per document once.
 
 9. To get the status of an expert, you need to get maximum positive feedback on at least **3 documents**.
   
