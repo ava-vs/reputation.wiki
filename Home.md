@@ -18,7 +18,7 @@ aVa Reputation takes two steps to monetize your achievements:
 
 ### How it works:
 * aVa collects your efforts spent on professional development (aVa Doctoken);
-* Turns aVa Doctoken documents into your Reputation;
+* Turns aVa Doctoken documents into your Reputation (aVa Reputation);
 * Provides a visualization of your Reputation (aVa dSBT);
 * Offers a tool to monetize your Reputation by providing its decentralized confirmation (aVa Verification).
 
