@@ -34,11 +34,11 @@ Use-cases for monetizing your Reputation:
 
 * Attracting a larger audience for:
 
-**  Reputable products;
+    *  Reputable products;
 
-** vendors and manufacturers with a positive reputation; 
+    * vendors and manufacturers with a positive reputation; 
 
-** channels and groups in social networks; 
+    * channels and groups in social networks; 
 
 * Attracting investors' attention to startups due to the reputation of participants;
 
