@@ -55,27 +55,27 @@ Use-cases for monetizing your Reputation:
 
 ### How to become an expert
 
-A participant who is registered in the system, but has not earned 100 reputations in any industry, is considered an **specialist**. Reputation is gained on the basis of documents entered into the system and feedback received from specialists and experts. 
+1. A participant who is registered in the system, but has not earned 100 reputations in any industry, is considered an **specialist**. Reputation is gained on the basis of documents entered into the system and feedback received from specialists and experts. 
 
-To gain reputation in any industry, one should first become a _specialist _and then an _expert_.
+2. To gain reputation in any industry, one should first become a _specialist _and then an _expert_.
 
-A participant who has accumulated **100 reputation** is considered a **specialist **and can participate in reviewing the documents of participants whose total reputation is less than 90. 
+4. A participant who has accumulated **100 reputation** is considered a **specialist **and can participate in reviewing the documents of participants whose total reputation is less than 90. 
 
-In order to become a specialist, you must have at least one paper that has received a positive review from an expert.
+5. In order to become a specialist, you must have at least one paper that has received a positive review from an expert.
 
-An **expert **is a participant in the system who has earned at least **500 reputation** in a particular field.
+6. An **expert **is a participant in the system who has earned at least **500 reputation** in a particular field.
 
-A maximum of **100 reputation** can be earned for one **document**;
+7. A maximum of **100 reputation** can be earned for one **document**;
 
-A specialist or expert can leave positive feedback for a maximum of **10 reputations per paper**. 
+8. A specialist or expert can leave positive feedback for a maximum of **10 reputations per paper**. 
 
-Exception: aVa project experts can give up to 100 reputations per document once.
+ _Exception_: aVa project experts can give up to 100 reputations per document once.
 
-To get the status of an expert, you need to get maximum positive feedback on at least **3 documents**.
- 
-The system considers no more than **10 documents** with the highest reputation value per member in the total branch balance, so the maximum reputation value is 1000.
+9. To get the status of an expert, you need to get maximum positive feedback on at least **3 documents**.
+  
+10. The system considers no more than **10 documents** with the highest reputation value per member in the total branch balance, so the maximum reputation value is 1000.
 
-Reputations of bfor uranches are combined when displaying the badge of the parent branch, but the total reputation value cannot exceed 1000 for experts, 499 for specialists and 99 for users.
+11. Reputations of child branches are combined when displaying the badge of the parent branch, but the total reputation value cannot exceed 1000 for experts, 499 for specialists and 99 for users.
 
 See also: 
 * [aVa Wiki](https://github.com/ava-vs/verification/wiki)
