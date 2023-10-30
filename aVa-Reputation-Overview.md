@@ -49,7 +49,7 @@ See [Reputation Badge page](https://github.com/ava-vs/verification/wiki/Reputati
 
 ### Consumers
 
-If the user has a reputation balance lower than the threshold (currently 50), he/she is called a "Consumer".
+If the user has a reputation balance lower than the threshold (currently 100) he/she is called a "Consumer".
 
 The consumer reputation account can be used to reduce the reputation of a product or service (product, project and product reputation), the sum of product (service) reputation is the supplier's reputation, regardless of his professional competence.
 
@@ -57,7 +57,7 @@ The consumer reputation account can be used to reduce the reputation of a produc
 
 The reputation system is managed by experts - participants who have proven their expertise, e.g. through published work, and have earned a certain reputation.
 
-As soon as a consumer exceeds the threshold of the branch's reputation balance (currently 50), they can become an expert.
+As soon as a consumer exceeds the threshold of the branch's reputation balance (currently 500), they can become an expert.
 
 To do so, he/she must publish some documents in the reputation system - books, articles, orders, projects, etc., and receive positive feedback from existing experts.
 
