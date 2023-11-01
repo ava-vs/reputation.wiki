@@ -26,17 +26,17 @@ where
 
 See [Fields of Science and Technology](https://github.com/ava-vs/reputation/wiki/Fields-of-Science-and-Technology)
 
-1.  ### Natural sciences
+1. Natural sciences
 
-2. ### Engineering and technology
+2. Engineering and technology
 
-3. ### Medical and health sciences
+3. Medical and health sciences
 
-4. ### Agricultural sciences
+4. Agricultural sciences
 
-5. ### Social science
+5. Social science
 
-6. ### Humanities
+6. Humanities
 
 
 ### aVa Cipher
