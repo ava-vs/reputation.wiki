@@ -1,6 +1,6 @@
 # [Fields of Science and Technology](https://github.com/ava-vs/reputation/wiki/Branches#fields-of-science-and-technology) 
 
-##[Natural sciences](https://en.wikipedia.org/wiki/Natural_sciences)
+## [Natural sciences](https://en.wikipedia.org/wiki/Natural_sciences)
 
 1.1. [Mathematics](https://en.wikipedia.org/wiki/Mathematics)
 
