@@ -2,12 +2,12 @@
 
 ## Overview 
 
-aVa allows you to turn your every professional growth effort into a Reputation and then monetize it.
+**aVa** allows you to turn your every professional growth effort into a **Reputation** and then monetize it.
 
-You:
+**You**:
 - learn, participate in events, close tasks in JIRA, write articles and books, speak at conferences, etc. - in general, you support your professional development.
 
-aVa Reputation takes two steps to monetize your achievements:  
+**aVa Reputation** takes two steps to monetize your achievements:  
 
 1. Your efforts, appreciated by experts, turn into a Reputation that will work for you, thanks to aVa; 
 2. Reputation gets materialized through:
