@@ -8,7 +8,13 @@
 
 ### 1. Overview:
 
-ICRC7-dSBT is an extension of the ICRC-7 standard. This extension implements the "soul binding" feature, which allows tokens to be bound to the user when they are minted and prevent their subsequent transfer.
+ICRC7-dSBT is an extension of the ICRC-7 standard. This extension implements the Soul Binding feature and related functionality.
+
+It allows tokens to be locked to the user when they are minted and prevents them from being transferred later.
+
+Dynamic means that it is possible to change metadata without re-mining the token. 
+
+More flexible collections are also added with this extension.
 
 ### 2. Data:
 
@@ -18,54 +24,49 @@ ICRC7-dSBT is an extension of the ICRC-7 standard. This extension implements the
 
 #### Method to retrieve the URI containing collection information
 
+Optional method for pre-formatted collections.
+
 ```candid "Methods" +=
-icrcxx_collectionUri : (collectionId: nat) -> variant { Ok: text; Err: Error; };
+collectionUri : (collectionId: nat) -> variant { Ok: text; Err: Error; };
 ```
 
 #### Method to retrieve the URI containing specific token instance information
 
+The method returns the badge format and content.
+
 ```candid "Methods" +=
-icrcxx_badgeUri : (tokenId: nat) -> variant { Ok: text; Err: Error; };
+badge : (tokenId: nat) -> variant { Ok: (text, text); Err: Error; };
 ```
 
 #### Method to retrieve the metadata format of the token
 
+Token can be pre-formatted for nice visualization.
+
 ```candid "Methods" +=
-icrcxx_metadata_format : (tokenId: nat) -> variant { 
+badge_format : (tokenId: nat) -> variant { 
   Ok: text;   // custom format type such as "ava", "agorapp", "dfinity", etc.
   Err: Error; 
 };
 ```
 
-#### Method to check if a token is locked, preventing it from being transferred
+#### Preventing token from being transferred
+
+The burn method should be implemented instead of ircr7_transfer method.
 
 ```candid "Methods" +=
-icrcxx_locked : (tokenId: nat) -> (bool) query;
-```
-
-#### Method to lock a token, making it non-transferable
-
-```candid "Methods" +=
-icrcxx_lock : (tokenId: nat) -> variant { 
+burn : (tokenId: nat) -> variant { 
  Ok: nat;     // tokenId
  Err: Error; 
 };  
 ```
 
-#### Method to unlock a token, allowing it to be transferred
-
-```candid "Methods" +=
-icrcxx_unlock : (tokenId: nat) -> variant { 
- Ok: nat;    // tokenId
- Err: Error; };
-```
 
 ### 4. Collection Management Methods:
 
 ####  Creates a new ICRC-7 collection.
 
 ```candid "Methods" +=
-icrcxx_createCollection : (record {
+createCollection : (record {
   metadata: record {
     collectionName: text;
     symbol: text;
@@ -80,7 +81,7 @@ icrcxx_createCollection : (record {
 #### Method to update an existing ICRC-7 collection's metadata
 
 ```candid "Methods" +=
-icrcxx_updateCollection : (record {
+updateCollection : (record {
   collectionId: nat;
   newMetadata: record {
     collectionName: opt text;
@@ -94,20 +95,41 @@ icrcxx_updateCollection : (record {
 };
 ```
 
-#### Method to delete an NFT collection
+#### Method to delete an ICRC7 collection
 
 ```candid "Methods" +=
-icrcxx_deleteCollection : (collectionId: nat) -> variant { 
+deleteCollection : (collectionId: nat) -> variant { 
  Ok: nat;       // collectionId
  Err: Error; };
 ```
 
-### 5. Events (for future implementation of event system):
+#### Method to add token to collection
 
-- **Mint**: Triggered when a new token is minted. Contains `badgeId`, `tokenAddress`, and `tokenId`.
+```candid "Methods" +=
+addToCollection: (collectionId: nat, tokenId: nat) -> variant { 
+ Ok: (nat, nat);      // collectionId, tokenId
+ Err: Error; 
+};
+```
+
+#### Method to remove token from collection
+
+```candid "Methods" +=
+removeFromCollection: (collectionId: nat, tokenId: nat) -> variant { 
+ Ok: (nat, nat);      // collectionId, tokenId
+ Err: Error; 
+};
+```
+
+### 5. Events:
+
+- **Create**: Triggered when a new SBT token is minted. Contains map (text, value) with all token fields and metadata.
+- **Burn**: Triggered when the SBT token is burned. Contains tokenId and map with necessary information.
 - **CollectionCreated**: Triggered upon the creation of a new collection. Contains the collection identifier and metadata.
 - **CollectionUpdated**: Triggered upon updating a collection's metadata. Contains the collection identifier and the new metadata.
 - **CollectionDeleted**: Triggered upon the deletion of a collection. Contains the identifier of the deleted collection.
+- **AddToCollection**: Triggered upon the adding token to existing collection. Contains the collection identifier and tokenId.
+- **RemoveFromCollection**: Triggered upon the removing token from collection. Contains the collection identifier and tokenId.
 
 ---
 
