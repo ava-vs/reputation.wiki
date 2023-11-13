@@ -36,7 +36,7 @@ Reputation badges are comprised of the highest reputation values in specific fie
 * Product reputation is given to delivery documents with customer feedback and affects the manufacturer's reputation;
 * Document reputation is placed on the document itself;
 * The maximum reputation change per document is 100;
-* Reputation is given by participants who have a certain level of reputation (hereinafter - experts) in a given field of knowledge. [Experts](#experts) are participants registered in the reputation system who have received a confirmation of their professional competence. Confirmations are issued, for example, on the basis of published works; 
+* Reputation is given by participants who have a certain level of reputation (hereinafter - experts) in a given field of knowledge. [Experts](#specialists-and-experts) are participants registered in the reputation system who have received a confirmation of their professional competence. Confirmations are issued, for example, on the basis of published works; 
 * The reputation badge consists of 3-5 parts with the highest reputation values in the respective fields (example for a document with the tags IT, AI, Java, Robots): 
 
 Tags can be set independently by the author and/or by the aVa project.
@@ -53,15 +53,19 @@ If the user has a reputation balance lower than the threshold (currently 100) he
 
 The consumer reputation account can be used to reduce the reputation of a product or service (product, project and product reputation), the sum of product (service) reputation is the supplier's reputation, regardless of his professional competence.
 
-### Experts
+### Specialists and Experts
 
 The reputation system is managed by experts - participants who have proven their expertise, e.g. through published work, and have earned a certain reputation.
 
-As soon as a consumer exceeds the threshold of the branch's reputation balance (currently 500), they can become an expert.
+As soon as a consumer exceeds the threshold of the branch's reputation balance (currently 100), they can become an Specialist.
+
+As soon as a Specialist exceeds the threshold of the branch's reputation balance (currently 500), they can become an Expert.
 
 To do so, he/she must publish some documents in the reputation system - books, articles, orders, projects, etc., and receive positive feedback from existing experts.
 
 Each user can be an expert in a maximum of 5 knowledge areas ("branches").
+
+Specialists and Experts receive [**incentive tokens**](#incentive-tokens) for reviewing participants' works.
 
 ### Reputation Distribution (Recognition)
 
@@ -96,6 +100,10 @@ The rate of reputation loss ("meltdown") is 10% for users and 30% for experts pe
 ### Branches
 
 See [Branches](https://github.com/ava-vs/reputation/wiki/Branches)
+
+### Incentive tokens
+
+See [Incentive tokens](https://github.com/ava-vs/reputation/wiki/Incentive tokens)
 
 ### API documentation
 
