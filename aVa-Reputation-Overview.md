@@ -103,7 +103,7 @@ See [Branches](https://github.com/ava-vs/reputation/wiki/Branches)
 
 ### Incentive tokens
 
-See [Incentive tokens](https://github.com/ava-vs/reputation/wiki/Incentive tokens)
+See [Incentive tokens](https://github.com/ava-vs/reputation/wiki/Incentive-tokens)
 
 ### API documentation
 
