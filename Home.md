@@ -57,9 +57,9 @@ Use-cases for monetizing your Reputation:
 
 1. A participant who is registered in the system, but has not earned 100 reputations in any industry, is considered an **specialist**. Reputation is gained on the basis of documents entered into the system and feedback received from specialists and experts. 
 
-2. To gain reputation in any industry, one should first become a _specialist _and then an _expert_.
+2. To gain reputation in any industry, one should first become a _specialist_ and then an _expert_.
 
-4. A participant who has accumulated **100 reputation** is considered a **specialist **and can participate in reviewing the documents of participants whose total reputation is less than 90. 
+4. A participant who has accumulated **100 reputation** is considered a **specialist** and can participate in reviewing the documents of participants whose total reputation is less than 90. 
 
 5. In order to become a specialist, you must have at least one paper that has received a positive review from an expert.
 
@@ -78,6 +78,7 @@ Use-cases for monetizing your Reputation:
 11. Reputations of child branches are combined when the parent branch badge is displayed, but the total reputation value cannot exceed 1000 for experts, 499 for specialists and 99 for users.
 
 See also: 
+* [aVa Reputation](https://github.com/ava-vs/reputation/wiki/aVa-Reputation-Overview)
 * [aVa Wiki](https://github.com/ava-vs/verification/wiki)
 * [ICRC-7](https://github.com/skilesare/ICRC/blob/patch-1/ICRCs/ICRC-7/ICRC-7.md)
 * [ICRC-7 dSBT Exstention](https://github.com/ava-vs/reputation/wiki/ICRC‐7-dSBT-Extention)
