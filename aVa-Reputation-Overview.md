@@ -81,7 +81,7 @@ Use-cases for monetizing your Reputation:
 11. Reputations of child branches are combined when the parent branch badge is displayed, but the total reputation value cannot exceed 1000 for experts, 499 for specialists and 99 for users.
 
 See also: 
-* [aVa Reputation](https://github.com/ava-vs/reputation/wiki/aVa-Reputation-Overview)
+* [aVa Reputation Description](https://github.com/ava-vs/reputation/wiki/aVa-Reputation-Description)
 * [aVa Wiki](https://github.com/ava-vs/verification/wiki)
 * [ICRC-7](https://github.com/skilesare/ICRC/blob/patch-1/ICRCs/ICRC-7/ICRC-7.md)
 * [ICRC-7 dSBT Exstention](https://github.com/ava-vs/reputation/wiki/ICRC‐7-dSBT-Extention)
