@@ -43,7 +43,7 @@ The period of possible reputation gain is 3 years from the date of publication.
 
 ### Reputation Badge
 
-See [Reputation Badge page](https://github.com/ava-vs/verification/wiki/Reputation-Badge-(dSBT))
+See [Reputation Badge page](https://github.com/ava-vs/reputation/wiki/Badges)
 
 ### Consumers
 
