@@ -1,14 +1,14 @@
 |ICRC|Title|Author|Discussions|Status|Type|Category|Created|
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-|XXext|Dynamic Soulbound Token Extention|Ilia Agafonov (@ilialor)|--|Draft|Extention|ICRC-7|2023-10-14|
+|7ext|Soulbound Token Extention|Ilia Agafonov (@ilialor)|--|Draft|Extention|ICRC-7|2023-10-14|
 
-# !!!!Draft!!! ICRC-7 Extention
+# !!!!Draft!!! ICRC-7 Extension
 
-## ICRC-7 Dynamic Soulbound Token Extention (ICRC7-dSBT)
+## ICRC-7ext Dynamic Soulbound Token Extension (ICRC7ext-dSBT)
 
 ### 1. Overview:
 
-ICRC7-dSBT is an extension of the ICRC-7 standard. This extension implements the Soul Binding feature and related functionality.
+ICRC7ext-dSBT is an extension of the ICRC-7 standard. This extension implements the Soul Binding feature and related functionality.
 
 It allows tokens to be locked to the user when they are minted and prevents them from being transferred later.
 
@@ -35,7 +35,7 @@ collectionUri : (collectionId: nat) -> variant { Ok: text; Err: Error; };
 The method returns the badge format and content.
 
 ```candid "Methods" +=
-badge : (tokenId: nat) -> variant { Ok: (text, text); Err: Error; };
+badge : (tokenId: nat) -> variant { Ok: [(text, text)]; Err: Error; };
 ```
 
 #### Method to retrieve the metadata format of the token
@@ -63,7 +63,7 @@ burn : (tokenId: nat) -> variant {
 
 ### 4. Collection Management Methods:
 
-####  Creates a new ICRC-7 collection.
+####  Creates a new ICRC-7ext collection.
 
 ```candid "Methods" +=
 createCollection : (record {
@@ -78,7 +78,7 @@ createCollection : (record {
  Err: Error; };
 ```
 
-#### Method to update an existing ICRC-7 collection's metadata
+#### Method to update an existing ICRC-7ext collection's metadata
 
 ```candid "Methods" +=
 updateCollection : (record {
@@ -95,7 +95,7 @@ updateCollection : (record {
 };
 ```
 
-#### Method to delete an ICRC7 collection
+#### Method to delete an ICRC7ext collection
 
 ```candid "Methods" +=
 deleteCollection : (collectionId: nat) -> variant { 
@@ -123,14 +123,20 @@ removeFromCollection: (collectionId: nat, tokenId: nat) -> variant {
 
 ### 5. Events:
 
-- **Create**: Triggered when a new SBT token is minted. Contains map (text, value) with all token fields and metadata.
-- **Burn**: Triggered when the SBT token is burned. Contains tokenId and map with necessary information.
+- **CreateEvent**: Triggered when a new event is created. A simple event to use as a flag.
+- **BurnEvent**: Triggered when the SBT token is burned. Contains tokenId and map with necessary information.
 - **CollectionCreated**: Triggered upon the creation of a new collection. Contains the collection identifier and metadata.
 - **CollectionUpdated**: Triggered upon updating a collection's metadata. Contains the collection identifier and the new metadata.
 - **CollectionDeleted**: Triggered upon the deletion of a collection. Contains the identifier of the deleted collection.
 - **AddToCollection**: Triggered upon the adding token to existing collection. Contains the collection identifier and tokenId.
 - **RemoveFromCollection**: Triggered upon the removing token from collection. Contains the collection identifier and tokenId.
 
+#### Reputational Events
+
+- **InstantReputationUpdateEvent**: This event must contain some information about the amount and basis for the immediate change in reputation.
+- **AwaitingReputationUpdateEvent**: This event should contain some information about the basis for the subsequent reputation change.
+- **NewRegistrationEvent**: This event must contain a principal to register in the reputation system.
+
 ---
 
-The ICRC-XX extension provides a some functions for creating non-transferable tokens on the Internet Computer, considering the features and requirements of ICRC-7.
+The ICRC-7ext extension provides a some functions for creating non-transferable tokens on the Internet Computer, considering the features and requirements of ICRC-7.
