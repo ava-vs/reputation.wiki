@@ -140,3 +140,7 @@ removeFromCollection: (collectionId: nat, tokenId: nat) -> variant {
 ---
 
 The ICRC-7ext extension provides a some functions for creating non-transferable tokens on the Internet Computer, considering the features and requirements of ICRC-7.
+
+#### SBT Sample
+
+See [SBT Badge](https://github.com/ava-vs/reputation/wiki/Badges)
