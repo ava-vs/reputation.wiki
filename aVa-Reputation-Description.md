@@ -1,6 +1,6 @@
 # aVa Reputation
 
-## aVa: Action-Based Decentralized Reputation Landscape.
+## aVa: Action-Based Decentralized Reputation Landscape
 
 ### Description
 
@@ -8,11 +8,9 @@ Each step you take alters the collective reputation of projects, services, produ
 
 Immerse in projects using Internet Identity, and observe your reputation escalate in tandem with your accomplishments.
 
-### How Reputation works:
+![reputation](https://github.com/ava-vs/reputation/assets/87578795/32fa06f2-ab0d-46c5-9254-e055e5b82235)
 
-![reputation](https://github.com/ava-vs/verification/assets/87578795/c2e346ca-bc9a-4506-96f9-a71c471fdd81)
-
-### Overview
+### How Reputation works
 
 The **Reputation** of aVa project is the professionalism of the work or service performed. It's confirmed by [experts](#experts). 
 
@@ -49,7 +47,7 @@ See [Reputation Badge page](https://github.com/ava-vs/verification/wiki/Reputati
 
 ### Consumers
 
-If the user has a reputation balance lower than the threshold (currently 100) he/she is called a "Consumer".
+If the user has a reputation balance lower than the threshold (currently **100**) he/she is called a "Consumer".
 
 The consumer reputation account can be used to reduce the reputation of a product or service (product, project and product reputation), the sum of product (service) reputation is the supplier's reputation, regardless of his professional competence.
 
@@ -57,9 +55,9 @@ The consumer reputation account can be used to reduce the reputation of a produc
 
 The reputation system is managed by experts - participants who have proven their expertise, e.g. through published work, and have earned a certain reputation.
 
-As soon as a consumer exceeds the threshold of the branch's reputation balance (currently 100), they can become an Specialist.
+As soon as a consumer exceeds the threshold of the branch's reputation balance (currently **100**), they can become an Specialist.
 
-As soon as a Specialist exceeds the threshold of the branch's reputation balance (currently 500), they can become an Expert.
+As soon as a Specialist exceeds the threshold of the branch's reputation balance (currently **500**), they can become an Expert.
 
 To do so, he/she must publish some documents in the reputation system - books, articles, orders, projects, etc., and receive positive feedback from existing experts.
 
