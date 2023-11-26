@@ -4,10 +4,6 @@ The reputation badge is a visualisation of the user's dynamic reputation non-tra
 
 The user's reputation badge could be used for various purposes, such as event tickets and badges, educational certificates and diplomas, copyright verification of books, articles and other works, etc.
 
-## Example of badge (specimen)
- 
-![Specimen_Card](https://github.com/ava-vs/verification/assets/87578795/31450824-e96c-4fa6-bac7-e19d01c6f6d4)
-
 ## aVa Reputation Protocol 
 
 ### Schema and Use-cases
@@ -140,3 +136,14 @@ Digital certificate with Reputation:
   ]
 }
 ```
+
+## Example of badge (specimen)
+
+### Certificate 
+
+![Specimen_Card](https://github.com/ava-vs/verification/assets/87578795/31450824-e96c-4fa6-bac7-e19d01c6f6d4)
+
+### Event 
+
+![Group 149 (4)](https://github.com/ava-vs/reputation/assets/87578795/dbad2e7e-5a41-432c-98e6-7e9b8e030de8)
+
