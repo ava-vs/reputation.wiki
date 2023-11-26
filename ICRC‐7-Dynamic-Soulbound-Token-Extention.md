@@ -78,3 +78,7 @@ This proposal is fully backward compatible with ICRC-7.
 
 ### Security Considerations
 There are no direct security considerations related to the implementation of this standard.
+
+#### SBT Sample
+
+See [SBT Badge](https://github.com/ava-vs/reputation/wiki/Badges)
