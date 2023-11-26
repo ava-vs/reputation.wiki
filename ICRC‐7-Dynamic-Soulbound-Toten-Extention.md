@@ -52,7 +52,7 @@ burn : (tokenId: nat) -> variant { Ok: nat; Err: Error; };
 Optional method for pre-formatted collections.
 
 ```candid "Methods" +=
-update_metadata: ((token_id: nat, Metadata new_metadata : [(Text, Value)]) -> variant { Ok: { nat; [(Text, Value)]}; Err: Error; };
+update_metadata: (token_id: nat, Metadata new_metadata : [(Text, Value)]) -> variant { Ok: { nat; [(Text, Value)]}; Err: Error; };
 ```
 
 #### Method to retrieve the URI containing specific token instance information
