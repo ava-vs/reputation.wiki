@@ -23,17 +23,17 @@ This extension introduces three specific methods: burn, update_metadata, and bad
 
 ```
 module type ICRC7_dSBT = {
-    /// @notice Burns a soulbound token.
-    /// @param token_id The token identifier.
+    // @notice Burns a soulbound token.
+    // @param token_id The token identifier.
     function burn(nat token_id) : async (Nat, Error);
 
-    /// @notice Updates the metadata of a soulbound token.
-    /// @param token_id The token identifier.
-    /// @param new_metadata The new metadata.
+    // @notice Updates the metadata of a soulbound token.
+    // @param token_id The token identifier.
+    // @param new_metadata The new metadata.
     function update_metadata(nat token_id, Metadata new_metadata) : async ();
 
-    /// @notice Returns the URI for the badge associated with the soulbound token.
-    /// @param token_id The token identifier.
+    // @notice Returns the URI for the badge associated with the soulbound token.
+    // @param token_id The token identifier.
     function badge_uri(nat token_id) : async (Text);
 };
 ```
