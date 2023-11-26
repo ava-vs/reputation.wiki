@@ -7,7 +7,7 @@
 
 ## Minimal Interface for Dynamic Soulbound Tokens (dSBT) Based on ICRC-7
 
-###Abstract
+### Abstract
 
 This standard is an extension of ICRC-7 and proposes a minimal interface for creating dynamically soulbound tokens (dSBT) using the feature detection functionalities provided by ICRC-7. A dSBT is a non-fungible token that is bound to a single account and has dynamically changeable properties.
 
