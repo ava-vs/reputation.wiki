@@ -8,7 +8,9 @@ The user's reputation badge could be used for various purposes, such as event ti
  
 ![Specimen_Card](https://github.com/ava-vs/verification/assets/87578795/31450824-e96c-4fa6-bac7-e19d01c6f6d4)
 
-## Use-cases
+## aVa Reputation Protocol 
+
+### Schema and Use-cases
 
 Digital certificate with Reputation:
  
