@@ -7,15 +7,18 @@
 
 ## Minimal Interface for Dynamic Soulbound Tokens (dSBT) Based on ICRC-7
 
-Abstract
+###Abstract
+
 This standard is an extension of ICRC-7 and proposes a minimal interface for creating dynamically soulbound tokens (dSBT) using the feature detection functionalities provided by ICRC-7. A dSBT is a non-fungible token that is bound to a single account and has dynamically changeable properties.
 
-Motivation
+### Motivation
+
 The Internet Computer community has expressed a need for non-transferable, non-fungible tokens with social pricing mechanisms, similar to World of Warcraft's soulbound items. However, the lack of a token standard leads many developers to block token transfers, which will lead to fragmentation and decreased composability in the long run.
 
 In this document, we outline a minimal addition to ICRC-7 that allows for the verification of a token's permanent non-transferability using ICRC-7's features.
 
-Contract Interface
+### Contract Interface
+
 This extension introduces three specific methods: burn, update_metadata, and badge_uri for dSBT tokens.
 
 ```
@@ -66,12 +69,12 @@ The data model for metadata is based on the generic Value type which allows for 
 
 The metadata attributes are expressed as (text, value) pairs where the first element is the name of the metadata attribute and the second element the corresponding value expressed through the Value type.
 
-Rationale
+### Rationale
 The inclusion of burn, update_metadata, and badge_uri methods provides a flexible and dynamic approach to managing soulbound tokens. 
 These methods align with the community's need for non-transferable, customizable tokens.
 
-Backward Compatibility
+### Backward Compatibility
 This proposal is fully backward compatible with ICRC-7.
 
-Security Considerations
+### Security Considerations
 There are no direct security considerations related to the implementation of this standard.
