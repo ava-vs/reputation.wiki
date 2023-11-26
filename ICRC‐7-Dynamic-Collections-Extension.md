@@ -1,6 +1,6 @@
 |ICRC|Title|Author|Discussions|Status|Type|Category|Created|
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-|7ext|Dynamic Collections|Ilia Agafonov (@ilialor)|--|Draft|Extention|ICRC-7|2023-11-14|
+|7ext|Dynamic Collections|Ilia Agafonov (@ilialor)|--|Draft|Extension|ICRC-7|2023-11-14|
 
 
 ### Abstract
