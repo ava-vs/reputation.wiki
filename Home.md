@@ -76,9 +76,9 @@ Use-cases for monetizing your Reputation:
 
 9. To get the status of an expert, you need to get maximum positive feedback on at least **3 documents**.
   
-10. The system considers no more than **10 documents** with the highest reputation value per member in the total branch balance, so the maximum reputation value is 1000.
+10. The system considers no more than **10 documents** with the highest reputation value per member in the total Category balance, so the maximum reputation value is 1000.
 
-11. Reputations of child branches are combined when the parent branch badge is displayed, but the total reputation value cannot exceed 1000 for experts, 499 for specialists and 99 for users.
+11. Reputations of child Categories are combined when the parent Category badge is displayed, but the total reputation value cannot exceed 1000 for experts, 499 for specialists and 99 for users.
 
 See also: 
 * [aVa Reputation Description](https://github.com/ava-vs/reputation/wiki/aVa-Reputation-Description)
