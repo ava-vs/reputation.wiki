@@ -55,19 +55,19 @@ The consumer reputation account can be used to reduce the reputation of a produc
 
 The reputation system is managed by experts - participants who have proven their expertise, e.g. through published work, and have earned a certain reputation.
 
-As soon as a consumer exceeds the threshold of the branch's reputation balance (currently **100**), they can become an Specialist.
+As soon as a consumer exceeds the threshold of the Category's reputation balance (currently **100**), they can become an Specialist.
 
-As soon as a Specialist exceeds the threshold of the branch's reputation balance (currently **500**), they can become an Expert.
+As soon as a Specialist exceeds the threshold of the Category's reputation balance (currently **500**), they can become an Expert.
 
 To do so, he/she must publish some documents in the reputation system - books, articles, orders, projects, etc., and receive positive feedback from existing experts.
 
-Each user can be an expert in a maximum of 5 knowledge areas ("branches").
+Each user can be an expert in a maximum of 5 knowledge areas ("Categories").
 
 Specialists and Experts receive [**incentive tokens**](#incentive-tokens) for reviewing participants' works.
 
 ### Reputation Distribution (Recognition)
 
-Each expert receives Distributive Reputation Tokens (DRTs) daily, in an amount equal to his or her balance in each branch. 
+Each expert receives Distributive Reputation Tokens (DRTs) daily, in an amount equal to his or her balance in each Category. 
 
 DRTs are used to increase the reputation of other users. 
 
@@ -85,9 +85,9 @@ You cannot burn the reputation of an expert whose reputation is higher than your
 
 ### Reputation Sharing
 
-If a document has multiple authors or branches (tags), the author(s) should set the reputation distribution shares. 
+If a document has multiple authors or Categories(tags), the author(s) should set the reputation distribution shares. 
 
-By default, the first 5 authors or branches get an equal share of the reputation (e.g. 20% each if the document has 5 tags).
+By default, the first 5 authors or Categories get an equal share of the reputation (e.g. 20% each if the document has 5 tags).
 
 ### Reputation meltdown
 
@@ -95,9 +95,9 @@ A member's reputation that is not supported by creating new documents or partici
 
 The rate of reputation loss ("meltdown") is 10% for users and 30% for experts per year.
 
-### Branches
+### Categories
 
-See [Branches](https://github.com/ava-vs/reputation/wiki/Branches)
+See [Categories](https://github.com/ava-vs/reputation/wiki/Categories)
 
 ### Incentive tokens
 
