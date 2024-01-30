@@ -41,7 +41,7 @@ See [Fields of Science and Technology](https://github.com/ava-vs/reputation/wiki
 
 ### aVa Cipher
 
-#### Narrow focus
+#### Narrow focus (e.g. 1.2.xxx Computer and information sciences)
 
 1.2.1 - aVa projects;
 
