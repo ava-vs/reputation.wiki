@@ -43,22 +43,22 @@ See [Fields of Science and Technology](https://github.com/ava-vs/reputation/wiki
 
 #### Narrow focus
 
-001 - Internet Computer (IC);
+1.2.1 - aVa projects;
 
-002 - aVa projects;
+1.2.2 - Internet Computer (IC);
 
-003 - Programming Languages;
+1.2.3 - Programming Languages;
 
 
-#### Groups
+#### Groups (e.g. 1.2.3.x -for Programming Languages)
 
-001 - Motoko;
+1.2.3.1 - Javascript;
 
-002 - Rust;
+1.2.3.2 - Rust;
 
-003 - Javascript;
+1.2.3.3 - Java;
 
-004 - Java;
+1.2.3.4 - Motoko;
 
 #### 10th Digit From End
 
