@@ -26,31 +26,31 @@ where
 
 See [Fields of Science and Technology](https://github.com/ava-vs/reputation/wiki/Fields-of-Science-and-Technology)
 
-1. Natural sciences
+1. Natural Sciences
 
-2. Engineering and technology
+2. Engineering and Technology
 
-3. Medical and health sciences
+3. Medical and Health Sciences
 
-4. Agricultural sciences
+4. Agricultural Sciences
 
-5. Social science
+5. Social Sciences
 
 6. Humanities
 
 
 ### aVa Cipher
 
-#### Narrow focus (e.g. 1.2.xxx Computer and information sciences)
+#### Narrow focus (e.g. 1.2.xxx Computer and Information Sciences)
 
 1.2.1 - aVa projects;
 
-1.2.2 - Internet Computer (IC);
+1.2.2 - Internet Computer;
 
 1.2.3 - Programming Languages;
 
 
-#### Groups (e.g. 1.2.3.x -for Programming Languages)
+#### Groups (e.g. 1.2.3.x - Programming Languages)
 
 1.2.3.1 - Javascript;
 
@@ -60,9 +60,15 @@ See [Fields of Science and Technology](https://github.com/ava-vs/reputation/wiki
 
 1.2.3.4 - Motoko;
 
-#### 10th Digit From End
+1.2.3.5 - Python;
 
-1 - Distributed Subaccount (for experts and speciatists only)
+1.2.3.6 - C++;
+
+1.2.3.7 - Solidity;
+
+#### First 11th Digit 
+1-10th - Category
+11th - Distributed Subaccount (for experts and speciatists only)
  
 
 
