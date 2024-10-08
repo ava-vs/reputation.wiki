@@ -60,17 +60,17 @@ Use-cases for monetizing your Reputation:
 
 ## Public Documents and Reputation
 
-To earn reputation, participants must make their base documents (such as accounts, contracts, articles, etc.) publicly available and immutable.
+To earn reputation, participants must make their base documents (such as accounts, contracts, articles, etc.) **publicly available and immutable**.
 
-The author can suggest a desired category for their document, but the final categorization is determined by the reputation system.
+The author can suggest a desired category for their document, but the final categorization is determined by the Reputation system.
 
-Specialists and experts evaluate the professional competence of the base document's author and recommend reputation points in the relevant category.
+**Specialists** and **experts** evaluate the professional competence of the base document's author and recommend reputation points in the relevant category.
 
 If a participant doesn't make their document public or restricts access to it, reputation cannot be awarded.
 
 ## Private Categories and Voting
 
-Participants can create private categories (e.g., "House #6 Flower Street, Mumbai") and group system participants within these categories.
+Participants can create **private categories** (e.g., "House #6 Flower Street, Mumbai") and group system participants within these categories.
 
 Reputation is not directly awarded in private categories, but participants can use their existing reputation from relevant public categories when voting.
 
